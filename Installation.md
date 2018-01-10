@@ -8,6 +8,3 @@ Metacello new
   repository: 'github://PolyMathOrg/DataFrame';
   load.
 ```
-
-## Subsection
-Hello, world!
